@@ -1,0 +1,18 @@
+{
+  "bots": {
+    "hermes": {
+      "name": "Hermes",
+      "discord_user_id": "1510463851974365294",
+      "voice_profile": "hermes_voice",
+      "description": "The main Hermes bot personality"
+    }
+  },
+  "voice_profiles": {
+    "hermes_voice": {
+      "name": "Hermes Voice",
+      "sample_files": ["sample2.wav"],
+      "language": "en",
+      "description": "Default voice for Hermes bot"
+    }
+  }
+}

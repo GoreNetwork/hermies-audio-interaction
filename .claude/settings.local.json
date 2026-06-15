@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebSearch",
+      "Bash(sshpass:*)",
+      "Bash(brew install:*)",
+      "Bash(ssh:*)",
+      "Bash(curl:*)",
+      "Bash(rsync:*)",
+      "Bash(scp:*)",
+      "Bash(tree:*)",
+      "Bash(pgrep:*)",
+      "Bash(uvicorn:*)",
+      "Bash(python3:*)",
+      "Bash(pip install:*)",
+      "Bash(conda create:*)",
+      "Bash(/opt/anaconda3/bin/conda create:*)",
+      "Bash(/opt/anaconda3/envs/hermies-audio/bin/pip install:*)",
+      "Bash(/opt/anaconda3/envs/hermies-audio/bin/uvicorn:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
